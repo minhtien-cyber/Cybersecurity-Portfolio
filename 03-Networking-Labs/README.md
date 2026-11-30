@@ -43,24 +43,8 @@ redundancy.
   in selected lab tests.
 
 
-## 03. IPv4 & IPv6 Packet Analysis
 
-### Technical Skills
-- IPv4 and IPv6 Static Routing
-- ARP
-- IPv6 Neighbor Discovery
-- ICMPv6
-- VLAN and Trunking
-- Cisco Discovery Protocol (CDP)
-
-### Results
-- Examined IPv4 and IPv6 routing tables.
-- Verified connectivity using ping.
-- Captured and analyzed network packets
-  using Wireshark.
-
-
-## 04. HSRP & Network Redundancy
+## 03. HSRP & Network Redundancy
 
 ### Technical Skills
 - Hot Standby Router Protocol (HSRP)
