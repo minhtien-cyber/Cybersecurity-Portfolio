@@ -1,6 +1,9 @@
+
 # Web Application Security
 
-Academic Cybersecurity Project
+## Overview
+Academic project focusing on web application security
+assessment in a controlled lab environment.
 
 ## Tools
 - Burp Suite
@@ -10,4 +13,16 @@ Academic Cybersecurity Project
 - Wapiti
 - Parrot OS
 
-## Project Report
+## Technical Skills
+- Web reconnaissance
+- Port and service discovery
+- HTTP request and response analysis
+- Web spidering
+- Vulnerability assessment
+- Authentication testing
+
+## Results
+Identified web server information and analyzed
+security alerts and remediation recommendations.
+
+
